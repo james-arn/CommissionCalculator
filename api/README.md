@@ -1,0 +1,1 @@
+To run api: cd "api" && dotnet run --urls="http://localhost:5000
